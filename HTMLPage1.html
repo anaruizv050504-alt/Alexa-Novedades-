@@ -1,0 +1,371 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexa Novedades </title>
+
+    <!-- Iconos de :contentReference[oaicite:0]{index=0} -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Standing, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #e3aaaa;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .logo {
+            width: 140px;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size:60px;
+        }
+
+        .contenedor {
+            padding: 20px;
+        }
+
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .producto {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .producto:hover {
+            transform: scale(1.05);
+        }
+
+        .producto img {
+           
+             width: 100%;
+             height: 300px;
+             object-fit: cover;
+             border-radius: 10px;
+        }
+
+        .precio {
+            color: green;
+            font-weight: bold;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+        }
+
+        .boton:hover {
+            background: #1ebc57;
+        }
+
+        footer {
+            background: #e3aaaa;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .redes a {
+            color: white;
+            margin: 10px;
+            font-size: 24px;
+            text-decoration: none;
+        }
+
+        .redes a:hover {
+            color: #25D366;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpeg" class="logo" alt="Logo">
+    <h1>Alexa</h1>
+    <p>Los mejores productos para ti</p>
+</header>
+
+<div class="contenedor">
+
+    <div class="productos">
+
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <img src="bolsa1.jpeg" alt="Producto 1">
+            <h3>Bolso negro</h3>
+            <p class="precio">$100</p>
+            
+            </a>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <img src="bolsa2.jpeg" alt="Producto 2">
+            <h3>Bolso Verde </h3>
+            <p class="precio">$150</p>
+            
+            </a>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="producto">
+            <img src="bolsa3.jpeg" alt="Producto 3">
+            <h3>Bolso negro estampado</h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+          <div class="producto">
+            <img src="bolsa4.jpeg" alt="Producto 3">
+            <h3>Bolso Lila</h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+          <div class="producto">
+            <img src="bolsa5.jpeg" alt="Producto 3">
+            <h3>Bolso negro </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+           <div class="producto">
+            <img src="bolsa6.jpeg" alt="Producto 3">
+            <h3>Bolso rojo </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+           <div class="producto">
+            <img src="bolsa7.jpeg" alt="Producto 3">
+            <h3>Bolsos Terrcota y Nude  </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+           <div class="producto">
+            <img src="bolsa8.jpeg" alt="Producto 3">
+            <h3>Bolso 3 piezas Verde azulado </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+           <div class="producto">
+            <img src="bolsa9.jpeg" alt="Producto 3">
+            <h3>Bolso Nude </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+           <div class="producto">
+            <img src="bolsa10.jpeg" alt="Producto 3">
+            <h3>Bolsos Negro,Rojo,Blanco </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+           <div class="producto">
+            <img src="cartera1.jpeg" alt="Producto 3">
+            <h3>Cartera Menta, rosa clarito  </h3>
+            <p class="precio">$200</p>
+        
+            </a>
+        </div>
+
+           <div class="producto">
+            <img src="cartera2.jpeg" alt="Producto 3">
+            <h3>Cartera negra y vino  </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+           <div class="producto">
+            <img src="cartera3.jpeg" alt="Producto 3">
+            <h3>Cartera chica Gris oscuro y café </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+          <div class="producto">
+            <img src="cartera5.jpeg" alt="Producto 3">
+            <h3>Cartera negra, beige, roja, café </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+          <div class="producto">
+            <img src="bolsa11.jpeg" alt="Producto 3">
+            <h3>Cosmetiquera </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="lapicera.jpeg" alt="Producto 3">
+            <h3>Cosmetiquera afelpada  </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+
+          <div class="producto">
+            <img src="pijama1.jpeg" alt="Producto 3">
+            <h3>Pijama 2 pzs estampado oso talla: </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="pijama2.jpeg" alt="Producto 3">
+            <h3>Pijama 2 pzs estampado panda talla: </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="pijama3.jpeg" alt="Producto 3">
+            <h3>Pijama 2 pzs estampado conejo talla: </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="pijama4.jpeg" alt="Producto 3">
+            <h3>Pijama 2 pzs estampado gato talla: </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="chanclas.jpeg" alt="Producto 3">
+            <h3>PSandalias Mujer No. </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="ventilador.jpeg" alt="Producto 3">
+            <h3>Mini Ventilador diseño:Hello Kitty, MyMelody </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="paragua.jpeg" alt="Producto 3">
+            <h3>Paraguas estampado durazno, aguacate(verde) y naranja(amarillo) </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="paraguas.jpeg" alt="Producto 3">
+            <h3>Paraguas estampado durazno, aguacate(verde) y naranja(amarillo) </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="vasosmi.jpeg" alt="Producto 3">
+            <h3>Vaso orejas de Mickey  </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="tintas.jpeg" alt="Producto 3">
+            <h3>Tintas para labios tonos disponibles </h3>
+            <img src="tonos.jpeg" alt="Producto 3">
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="dulcero.jpeg" alt="Producto 3">
+            <h3>Kit belleza corazón  </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="arreglo1.jpeg" alt="Producto 3">
+            <img src="arreglo2.jpeg" alt="Producto 3">
+            <h3>Arreglo con luces, peluche y globo </h3>
+            <p class="precio">$200</p>
+            
+            </a>
+        </div>
+
+         <div class="producto">
+            <img src="arreglo3.jpeg" alt="Producto 3">
+            <h3>Arreglo peluche Kitty y globo </h3>
+            <p class="precio">$250</p>
+            
+            </a>
+        </div>
+
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Síguenos en redes sociales</p>
+
+    <div class="redes">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <p>© 2026 Mi Catálogo</p>
+</footer>
+
+</body>
+</html>
